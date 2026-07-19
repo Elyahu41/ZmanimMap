@@ -1,0 +1,42 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.ZmanimMap" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- App & Dialog Backgrounds -->
+        <item name="android:windowBackground">@color/dark_primary</item>
+        <item name="colorSurface">@color/dark_primary</item>
+
+        <!-- Stop Material 3 from auto-lightening dark surfaces based on elevation -->
+        <item name="elevationOverlayEnabled">false</item>
+
+        <!-- Button Backgrounds -->
+        <item name="colorPrimary">@color/dark_button_background</item>
+        <!-- Text inside the buttons -->
+        <item name="colorOnPrimary">@color/dark_text_color</item>
+
+        <!-- Standard Text & Dialog Titles -->
+        <item name="colorOnSurface">@color/dark_text_color</item>
+        <item name="colorOnSurfaceVariant">@color/dark_text_color</item>
+        <item name="android:textColor">@color/dark_text_color</item>
+        <item name="android:textColorPrimary">@color/dark_text_color</item>
+
+        <!-- Highlights & Status Bars -->
+        <item name="colorSecondary">@color/dark_highlighted</item>
+        <item name="colorOnSecondary">@color/dark_on_highlighted</item>
+        <item name="android:statusBarColor">@color/dark_primary</item>
+        <item name="android:navigationBarColor">@color/dark_primary</item>
+
+        <!-- Tell the app to use a special theme just for Material Dialogs -->
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.ZmanimMap.AlertDialog</item>
+    </style>
+
+    <!-- The custom Dialog Theme -->
+    <style name="ThemeOverlay.ZmanimMap.AlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <!-- Force the exact background color -->
+        <item name="colorSurface">@color/dark_primary</item>
+        <item name="android:background">@color/dark_primary</item>
+
+        <!-- Dialog Action Buttons (Cancel/OK) use colorPrimary for their TEXT color. -->
+        <!-- We swap it to your light text color here so they pop against the dark background. -->
+        <item name="colorPrimary">@color/dark_text_color</item>
+    </style>
+</resources>

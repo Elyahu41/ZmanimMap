@@ -1,0 +1,19 @@
+{
+  "version": 8,
+  "sources": {
+    "maplibre": {
+      "type": "raster",
+      "url": "https://demotiles.maplibre.org/tiles/tiles.json",
+      "tileSize": 256
+    }
+  },
+  "layers": [
+    {
+      "id": "raster-base-layer",
+      "type": "raster",
+      "source": "maplibre",
+      "minzoom": 0,
+      "maxzoom": 22
+    }
+  ]
+}

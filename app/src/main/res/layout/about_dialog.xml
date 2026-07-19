@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="24dp">
+
+        <!-- Core App Purpose -->
+        <TextView
+            android:id="@+id/aboutAppDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Zmanim Map is a dedicated Android application engineered from the ground up with Kosher devices as the primary focus. The app delivers reliable offline navigation and precise Zmanim calculations utilizing pre-downloaded map data and preset cities. Built on modern, high-accuracy framework architectures, Zmanim Map ensures fluid compatibility across generations of hardware. Ranging from contemporary touchscreen smartphones to legacy devices featuring physical keypad navigation."
+            android:textAppearance="?attr/textAppearanceBodyLarge"
+            android:textColor="?attr/colorOnSurface" />
+
+        <!-- Developer Attribution -->
+        <TextView
+            android:id="@+id/aboutDeveloper"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Created by Elyahu Jacobi."
+            android:textAppearance="?attr/textAppearanceBodyMedium"
+            android:textColor="?attr/colorOnSurfaceVariant" />
+
+        <!-- Visual Divider Line -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="16dp"
+            android:background="?attr/colorSurfaceVariant" />
+
+        <!-- Credits Header -->
+        <TextView
+            android:id="@+id/aboutCreditsTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Credits"
+            android:textAppearance="?attr/textAppearanceLabelLarge"
+            android:textColor="?attr/colorPrimary"
+            android:textStyle="bold" />
+
+        <!-- Library Attribution -->
+        <TextView
+            android:id="@+id/aboutCreditsBody"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="The zmanim are calculated using the KosherJava API (3.0.0) created by Eliyahu Hershfeld.\n\nSee ZmanimMap.com for the original inspiration for this app."
+            android:textAppearance="?attr/textAppearanceBodyMedium"
+            android:textColor="?attr/colorOnSurfaceVariant" />
+
+    </LinearLayout>
+</ScrollView>

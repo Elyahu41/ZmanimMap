@@ -1,0 +1,27 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.ZmanimMap" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- App & Dialog Backgrounds -->
+        <item name="android:windowBackground">@color/light_primary</item>
+        <item name="colorSurface">@color/light_primary</item>
+
+        <!-- Button Backgrounds -->
+        <item name="colorPrimary">@color/light_button_background</item>
+        <!-- Text inside the buttons -->
+        <item name="colorOnPrimary">@color/light_primary</item>
+
+        <!-- Standard Text & Dialog Titles -->
+        <item name="colorOnSurface">@color/light_text_color</item>
+        <item name="colorOnSurfaceVariant">@color/light_text_color</item>
+        <item name="android:textColor">@color/light_text_color</item>
+        <item name="android:textColorPrimary">@color/title_text_color</item>
+
+        <!-- Highlights & Status Bars -->
+        <item name="colorSecondary">@color/light_highlighted</item>
+        <item name="colorOnSecondary">@color/light_on_highlighted</item>
+        <item name="android:statusBarColor">@color/light_primary</item>
+        <item name="android:navigationBarColor">@color/light_primary</item>
+    </style>
+
+    <style name="Theme.ZmanimMap" parent="Base.Theme.ZmanimMap" />
+</resources>
